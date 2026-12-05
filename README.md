@@ -1,1 +1,1 @@
-# legendary-memory
+Today the 5th of December 2026, I learnt about specificity and about the heirarchy of selectors when styling a project using CSS
