@@ -1,1 +1,2 @@
 Today the 5th of December 2026, I learnt about specificity and about the heirarchy of selectors when styling a project using CSS
+9th December 2026, Still on the specificity of selectors in CSS, today was a more indept study of the various selectors and their specificity value, which selectors can override which and how to and not to apply those selectors for example adding the !important attribute to any selector's value will override thge selctor heirarchy giving it priority no matter how low the selector is on the specificity scale.
