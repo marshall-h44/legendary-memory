@@ -1,0 +1,27 @@
+a:link {
+  color: red;
+}
+
+a:hover {
+  color: brown;
+}
+
+a:active {
+  color: blue;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:focus {
+  outline: 2px solid yellow;
+}
+
+li {
+  line-height: 3
+}
+
+a {
+  text-decoration: none;
+}
